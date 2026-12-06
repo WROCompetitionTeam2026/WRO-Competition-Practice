@@ -4,6 +4,8 @@
 
 Vocacional Manuel Méndez Liciaga · San Sebastián, Puerto Rico
 
+La [edición de marzo a diciembre de 2026](ERA-Libreta-de-ingenieria-WRO-2026.pdf) recoge la finalización de la versión de práctica de obstáculos en SPIKE Prime y el resultado de dos vueltas en tres minutos. El [índice de documentos](README.md) reúne las ediciones en PDF y Word.
+
 Esta presentación usa el contenido de la libreta que ya escribió el equipo, con las correcciones de redacción y ortografía de su copia en Word.
 Los registros llegan hasta el 2 de octubre de 2026. Los resultados y las observaciones corresponden al relato del equipo.
 

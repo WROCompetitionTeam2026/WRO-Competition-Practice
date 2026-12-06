@@ -1,79 +1,34 @@
-# WRO Future Engineers / requisitos de documentación
+# ERA · WRO Future Engineers 2026 submission status
 
-**Referencias:** reglas internacionales de 2026, capítulo 7 y apéndice C; rúbrica de documentación; preguntas y respuestas oficiales revisadas el 3 de octubre de 2026. Para un evento en Puerto Rico, hay que seguir las instrucciones del organizador local.
+The 2026 international requirements come from Chapter 7 and Appendix C of the rules. The submissions are evaluated using five engineering criteria worth up to 30 points in total. For national and regional events in Puerto Rico, follow the instructions issued by the local organizer.
 
-## Documentos oficiales
+| Criterion | ERA evidence |
+| --- | --- |
+| Mobility and mechanical design | [Chassis, transmission and six vehicle views](../Mechanics/README.md), journal pages 3–4 |
+| Power and sensor architecture | [Port map and wiring](../Electronics/README.md), page 5 |
+| Software architecture and obstacles | [Program screenshots](../Code/README.md) and challenge strategy, page 6 |
+| Engineering decisions | December practice result, sensor and mechanical iterations, and development log, pages 7–9 |
+| Reproducibility and repository quality | [English README](../README.md), version and asset inventories, and workshop steps, page 10 |
 
-- [Temporada WRO 2026](https://wro-association.org/competition/2026-season/)
-- [Reglas de Future Engineers](https://wro-association.org/wp-content/uploads/WRO-2026-Future-Engineers-Self-Driving-Cars-General-Rules.pdf)
-- [Rúbrica de documentación](https://wro-association.org/wp-content/uploads/WRO-2026-Future-Engineers-Documentation-Rubric.pdf)
-- [Preguntas y respuestas oficiales](https://wro-association.org/competition/questions-answers/)
-- [Plantilla oficial del repositorio](https://github.com/World-Robot-Olympiad-Association/wro2022-fe-template)
+## Evidence for an international submission
 
-## Relación con la plantilla
+| Item | Current evidence and remaining verification |
+| --- | --- |
+| English documentation | The main README describes the solution in English and exceeds 5,000 characters. The [English journal PDF](ERA-Engineering-Journal-WRO-2026.pdf) is available for printing. Historical material and some supporting galleries are in Spanish. |
+| Competition source code | The public repository contains reference screenshots. The editable SPIKE project and documented control code corresponding to the competition build remain to be supplied. |
+| Photographs | [Six views](../Mechanics/Vehicle%20Photos/README.md) and [team photos](../General%20Photos/README.md) are available. Confirm the matching competition build and identify a photograph of all three students. |
+| Driving demonstrations | [Practice clips](../video/video.md) are available. The international submission requires a public or unlisted YouTube video for each challenge showing at least 30 seconds of autonomous driving. Both links remain pending. |
+| December test evidence | The team reported two laps in three minutes in obstacle practice. Record the matching build, program and track layout, and document the full three-lap run and parking. |
+| Technical inspection | Measure the final vehicle and confirm drivetrain, steering, sensor positions and the Slot 1 startup sequence. Record the parts, gear ratio, calibration and power use needed to reproduce it. |
+| Public repository and dates | The repository is public. Chapter 7 calls for a first commit at least two months before the event with at least 20% of the final code, a second at least one month before, and a third at least two weeks before. It calls for submitting the link at least three weeks before the event and keeping the repository public for at least 12 months afterward. Verify the actual submission date and revision with the event instructions. |
 
-| Sección de la plantilla | Ubicación en este repositorio |
-|---|---|
-| `src` | [Capturas de programación](../Code/README.md) |
-| `schemes` | [Electrónica y diagrama](../Electronics/README.md) |
-| `v-photos` | [Las seis vistas del carro](../Mechanics/Vehicle%20Photos/README.md) |
-| `t-photos` | [Fotos del equipo](../General%20Photos/README.md) |
-| `video` | [Videos](../video/video.md) |
-| `models` | [Modelos 3D](../Mechanics/3D%20Models/README.md) |
-| `other` | [Documentación](README.md) y [archivo histórico](../archive/README.md) |
+## Official sources
 
-Los nombres de la plantilla son una referencia para organizar el material. La organización del repositorio permite encontrar las secciones correspondientes sin duplicar las fotos.
+- [WRO Future Engineers 2026 rules](https://wro-association.org/wp-content/uploads/WRO-2026-Future-Engineers-Self-Driving-Cars-General-Rules.pdf)
+- [Documentation rubric](https://wro-association.org/wp-content/uploads/WRO-2026-Future-Engineers-Documentation-Rubric.pdf)
+- [Official questions and answers](https://wro-association.org/competition/questions-answers/)
+- [Optional Surprise Rule for the International Final](https://wro-association.org/wp-content/uploads/WRO-2026-Future-Engineers-Extra-Task.pdf)
+- [Official repository template](https://github.com/World-Robot-Olympiad-Association/wro2022-fe-template)
+- [WRO Puerto Rico](https://wro.pr/)
 
-## Estado de la documentación
-
-| Requisito internacional | Estado actual |
-|---|---|
-| Repositorio público | El repositorio está publicado; debe mantener la visibilidad durante el período requerido |
-| README en inglés de por lo menos 5,000 caracteres | La presentación actual está en **español**, por petición del equipo. Tiene más de 5,000 caracteres, pero no cumple el requisito internacional de idioma |
-| Explicación de movilidad, energía, sensores y obstáculos | Disponible en las secciones técnicas y en la libreta |
-| Código de todos los componentes programados | Se publican **capturas solamente**. Los programas editables y las exportaciones quedan locales; esta publicación no sustituye la entrega internacional del código de control |
-| Fotos de las seis vistas del carro | Disponibles; confirmar que representan el montaje después de los últimos cambios |
-| Foto del equipo | Hay fotos de eventos; falta confirmar una que muestre a los tres estudiantes |
-| Un video de YouTube por reto con al menos 30 segundos de conducción autónoma | Los clips originales están publicados; faltan los dos enlaces correspondientes |
-| Libreta y copia impresa para la final internacional | La libreta y el PDF están en español. La final internacional solicita documentación en inglés |
-| Archivos de fabricación, cuando apliquen | No se recibieron modelos de este tipo; la carpeta contiene una explicación |
-| Información suficiente para reproducir el montaje | Hay fotos y conexiones de referencia; faltan medidas, piezas, relación de engranajes, consumo y código publicable |
-
-Esta tabla presenta el estado real del material disponible. La presentación en español y la publicación de capturas responden a las instrucciones del equipo; los requisitos internacionales se mantienen como referencia aparte.
-
-## Plazos de commits y visibilidad
-
-El capítulo 7 solicita:
-
-1. Un primer commit por lo menos **dos meses antes de la competencia**, con al menos **una quinta parte de la cantidad final de código**.
-2. Un segundo commit por lo menos **un mes antes**.
-3. Un tercer commit por lo menos **dos semanas antes**. Esa versión es la referencia principal para evaluar la documentación.
-4. Entregar el enlace del repositorio por lo menos **tres semanas antes**, conforme a la fecha y hora establecidas por el organizador.
-5. Mantener el repositorio público desde la entrega hasta por lo menos **doce meses después de la competencia**.
-
-El historial original contiene diez commits del 26–30 de abril de 2026. La fecha del evento y la versión entregada para evaluación no se incluyeron en el material, así que esos plazos no se presentan como verificados. Las fechas de las carpetas y de guardado de los programas son distintas a las fechas reales de publicación.
-
-## Los cinco criterios de la rúbrica
-
-Cada criterio se evalúa con 0, 2, 4 o 6 puntos, para un máximo de **30 puntos de documentación**.
-
-| Criterio | Evidencia disponible |
-|---|---|
-| Movilidad y diseño mecánico | [Mecánica](../Mechanics/README.md), seis vistas y registros del montaje |
-| Arquitectura de energía y sensores | [Electrónica](../Electronics/README.md), conexiones e historia de los sensores |
-| Programación y estrategia de obstáculos | [Capturas](../Code/README.md), explicaciones y diagrama de flujo |
-| Decisiones de ingeniería y funcionamiento del sistema | [Libreta](Engineering-Journal.md): prototipos, limitaciones de sensores y motivos de los cambios |
-| Reproducibilidad y calidad del repositorio | README, galerías, inventarios e historial; publicación del código pendiente |
-
-La rúbrica considera el razonamiento, las pruebas y la posibilidad de reproducir el proyecto. Los resultados publicados son los que ya registró el equipo; no se añadieron mediciones de torque, corriente, velocidad ni porcentajes de éxito.
-
-## Detalles del carro y del programa
-
-- Las reglas 11.3–11.5 piden cuatro ruedas, un sistema de tracción conectado y un actuador de dirección. El prototipo de tres ruedas corresponde a una etapa de pruebas.
-- La regla 9.11 indica el procedimiento de espera y botón de inicio, y el uso del espacio uno en SPIKE. Los programas recientes revisados comienzan el avance en su evento de inicio.
-- Las versiones #6/#7/#8 utilizan distancia y yaw. No muestran por sí solas una tarea completa de pilares rojo/derecha y verde/izquierda, tres vueltas y estacionamiento.
-- Las medidas, la masa y la configuración final deben confirmarse en el carro que se use en la pista.
-
-Las preguntas y respuestas oficiales también aclaran la medición del estacionamiento, el tamaño del carro, la orientación al estacionarse y la evaluación cuando las ruedas tienen distintos anchos. Consulta las referencias antes del evento.
-
-[Volver al inicio](../README.md)
+[Document index](README.md) · [Project home](../README.md)

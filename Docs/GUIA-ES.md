@@ -6,15 +6,15 @@
 - **Electronics:** conexiones del hub y diagrama de referencia.
 - **Mechanics:** seis vistas del carro, mecanismos y cambios de montaje.
 - **General Photos:** fotos del equipo, eventos y documentación.
-- **Docs:** libreta corregida, PDF e inventarios.
+- **Docs:** libreta actualizada en español e inglés, en PDF y Word, más el material histórico y los inventarios.
 - **video:** cinco clips originales, con miniaturas y duración.
 - **archive:** documentos y material histórico.
 
 ## La libreta
 
-El [documento original](Originals/Historial-de-documentacion.docx) está conservado. La [copia corregida](Historial-de-documentacion-corregido.docx) mantiene el formato. La [presentación en español](Engineering-Journal.md) y el [PDF](Engineering-Journal.pdf) usan los registros que ya escribió el equipo.
+La [libreta actualizada en español](ERA-Libreta-de-ingenieria-WRO-2026.pdf) incluye la práctica de obstáculos de diciembre en la que ERA completó dos vueltas en tres minutos. El [índice de documentos](README.md) reúne ambas ediciones y el material histórico.
 
-**Student Engineers** es el nombre del equipo y **ERA** es el nombre del carro. La presentación principal utiliza español natural de Puerto Rico.
+**Student Engineers** es el nombre del equipo y **ERA** es el nombre del carro. El README principal está en inglés para la revisión internacional.
 
 ## Programas y capturas
 
@@ -26,6 +26,6 @@ En GitHub se publican las **capturas**, no los proyectos editables ni las export
 2. Foto donde aparezcan los tres estudiantes y confirmación de las vistas del montaje final.
 3. Fecha del evento para revisar los plazos.
 4. Medidas, masa, engranajes, piezas y consumo del carro.
-5. Código de control y documentación en inglés, si la entrega es para la final internacional. La publicación actual está en español y contiene capturas por decisión del equipo.
+5. Proyecto SPIKE y código de control de la versión de competencia. El repositorio tiene capturas de versiones de referencia.
 
 [Requisitos y referencias](WRO-Documentation.md) · [Volver al inicio](../README.md)

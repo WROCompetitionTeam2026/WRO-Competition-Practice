@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Diciembre de 2026
+
+- Publicamos la libreta de ERA de marzo a diciembre en español e inglés, en PDF y Word.
+- Registramos la finalización de la versión de práctica de obstáculos y el ensayo de dos vueltas en tres minutos.
+- Actualizamos el README principal en inglés y el estado de la documentación para WRO 2026.
+
 ## 3 de octubre de 2026 / español y publicación de capturas
 
 - Actualizamos el nombre del equipo a **Student Engineers** y mantenemos **ERA** como nombre del carro.
