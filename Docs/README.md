@@ -12,6 +12,7 @@ The current journal covers March–December 2026. It includes the six vehicle vi
 ## Evidence and references
 
 - [WRO submission status and official references](WRO-Documentation.md)
+- [Use of artificial intelligence](AI-Use.md): what the AI did, what the team did, and why
 - [Spanish development log from the earlier edition](Engineering-Journal.md)
 - [Spanish quick guide](GUIA-ES.md)
 - [Earlier PDF](Engineering-Journal.pdf), [corrected Word copy](Historial-de-documentacion-corregido.docx) and [original Word document](Originals/Historial-de-documentacion.docx)

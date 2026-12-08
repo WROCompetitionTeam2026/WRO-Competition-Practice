@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 8 de diciembre de 2026 / uso de inteligencia artificial
+
+- Añadimos [Docs/AI-Use.md](Docs/AI-Use.md), que explica cómo usamos el asistente de IA Claude: qué hizo la IA, qué hizo el equipo y por qué lo usamos.
+- Añadimos una sección sobre el uso de IA al README principal y la enlazamos desde el índice de documentación y el estado de entrega.
+- Citamos las reglas 3.3 y 3.7 de 2026, que exigen que la programación sea trabajo del equipo, y anotamos que estamos confirmando su aplicación con WRO Puerto Rico.
+
 ## Diciembre de 2026
 
 - Publicamos la libreta de ERA de marzo a diciembre en español e inglés, en PDF y Word.

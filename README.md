@@ -4,7 +4,7 @@
 
 Autonomous vehicle built with LEGO SPIKE Prime
 
-[Engineering journal in English (PDF)](Docs/ERA-Engineering-Journal-WRO-2026.pdf) · [Libreta en español (PDF)](Docs/ERA-Libreta-de-ingenieria-WRO-2026.pdf) · [Editable editions and archive](Docs/README.md) · [WRO submission status](Docs/WRO-Documentation.md)
+[Engineering journal in English (PDF)](Docs/ERA-Engineering-Journal-WRO-2026.pdf) · [Libreta en español (PDF)](Docs/ERA-Libreta-de-ingenieria-WRO-2026.pdf) · [Editable editions and archive](Docs/README.md) · [WRO submission status](Docs/WRO-Documentation.md) · [Use of AI](Docs/AI-Use.md)
 
 <img src="Mechanics/Vehicle%20Photos/front.jpg" alt="ERA with its front distance sensor and front wheels visible" width="580" />
 
@@ -71,6 +71,12 @@ The public screenshots describe the distance and yaw reference versions. The Dec
 4. Test both directions, vary starting and pillar positions, and record the program version, setup, battery, elapsed time, lap count, correct passes and parking result.
 
 At the October 3 competition a USB drive carrying the newer programs failed. We recovered an older version and spent part of practice adjusting it. In November we added backup copies and built a digital track simulator to continue working during the school break. These changes helped us resume testing, while the physical track remained the place to verify the driving result.
+
+## Use of artificial intelligence
+
+We used an AI assistant, **Claude** by Anthropic through Claude Code, from late November to December 2026. The team designed and built ERA, wrote all of the Open Challenge programs and wrote the first version of the Obstacle Challenge program. The AI then improved and extended the Obstacle Challenge program a lot, based on our test reports from the real track. It also built testing tools (a robot and track emulator, a Bluetooth sensor logger and a random layout generator), analyzed our run logs and helped write the documentation. The team ran every real test, took the measurements and chose which versions to keep.
+
+The 2026 rules do not mention AI by name. Rule 3.3 says coding of the vehicle may be done only by the team, and rule 3.7 says the control program must be the team's own work. We describe our AI use in full so judges can see exactly how the solution was made, and we are confirming with WRO Puerto Rico how these rules apply. [Full description of our AI use](Docs/AI-Use.md)
 
 ## WRO documentation and evidence
 
